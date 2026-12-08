@@ -1,0 +1,1 @@
+# ley-de-enfriamiento-de-newton
